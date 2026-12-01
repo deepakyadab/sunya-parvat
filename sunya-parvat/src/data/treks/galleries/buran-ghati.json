@@ -65,6 +65,19 @@
     "sourceUrl": "/journal/buran-ghati-solo#stream"
   },
   {
+    "src": "/journal/buran-ghati-solo/moonrise-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-solo/moonrise-640.jpg",
+    "width": 1280,
+    "height": 720,
+    "scope": "route",
+    "alt": {
+      "en": "The moon rising over a dark ridge above tents beside a stream"
+    },
+    "author": "Sunya Parvat",
+    "license": "All rights reserved",
+    "sourceUrl": "/journal/buran-ghati-solo#moonrise"
+  },
+  {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/960px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",
     "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/500px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",
     "srcLarge": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/1280px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",

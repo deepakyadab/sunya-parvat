@@ -24,6 +24,7 @@ const reflections = [
         temple: { w: 1280, h: 1706 }, ridge: { w: 1280, h: 960 }, litham: { w: 1280, h: 720 }, goats: { w: 1280, h: 960 },
         boots: { w: 1280, h: 1706 }, maggi: { w: 1280, h: 1706 }, dusk: { w: 1280, h: 1706 }, glow: { w: 1280, h: 960 },
         river: { w: 1280, h: 960 }, flowers: { w: 960, h: 540 },
+        orchard: { w: 1280, h: 1706 }, lake: { w: 1280, h: 1706 }, bharal: { w: 1280, h: 960 }, rockroad: { w: 1280, h: 1706 },
       },
     },
     body: { en: `This isn't a trek guide. Trek companies already have plenty of those. This is how Buran Ghati actually went for us in late September 2026, day by day: the heights, the food, the cold, and a few things you won't find on a brochure. If you only want the practical details, they are in a short list at the end.
@@ -33,6 +34,8 @@ const reflections = [
 I went on my own. I took a bus from Delhi ISBT to Shimla and met the rest of the group there: a trek company batch of just four trekkers, me included, all strangers to each other. We left Shimla around 9 in the morning. It is a long drive, about 160 km, and we reached Janglik between 4 and 5 in the evening.
 
 Janglik sits at about 9,200 ft (2,800 m) and it is the last village on the road. It is also apple country. We walked around the orchards and asked the families who own them if we could try an apple. They were so kind and sweet about it. Then dinner in the village, and an early night.
+
+[photo orchard] Apple trees heavy with fruit in a Janglik orchard.
 
 ## Day 2 · Janglik to Dayara Thach (11,150 ft)
 
@@ -52,6 +55,8 @@ Dayara to Litham is a short day, about 4 to 5 km. Litham is the busy one. In the
 
 We spent two nights at Litham. On day 4 we walked up to Chandranahan Lake, at about 13,200 ft (4,020 m), roughly 6 km there and back. Chandranahan is where the Pabbar river begins, and the walk up doubles as acclimatisation for the pass. It was really great.
 
+[photo lake] Chandranahan Lake. The water is so clear you can count the stones.
+
 We also tried rappelling at Litham, and honestly it was one of the most fun parts of the whole trek.
 
 This is where being a small group paid off. Our two local guides, Pradeep and Rohit, were very sweet people and always ready to help. Our trek leader was kind, very knowledgeable, and genuinely interesting to talk to. With only four of us, we actually got to know them, and each other.
@@ -64,7 +69,9 @@ About 4 to 5 km up to Dhunda, the last camp before the pass. On the way up we pa
 
 [photo ridge] The ridge on the way up to Dhunda, with the moon still out.
 
-Dhunda is high, open and cold. We spotted mountain deer on the slopes here, which you don't see often.
+Dhunda is high, open and cold. We spotted a herd of what we called mountain deer on the slopes here. From the photo, they are most likely bharal, the Himalayan blue sheep. They are wild, shy and well camouflaged, and you don't often get to watch a herd grazing like this.
+
+[photo bharal] A herd of bharal (Himalayan blue sheep) grazing near Dhunda.
 
 [photo boots] Afternoon at Dhunda, from the door of our tent.
 
@@ -96,7 +103,9 @@ The last walk is downhill through forest to Barua village, about 5 to 7 km, whic
 
 [video flowers] The last morning, walking down to Barua in the rain.
 
-From Barua we took a car back to Shimla, about 200 km and most of the day. We spent the night in an Airbnb near the Shimla ISBT, rested, and I took the bus home to Delhi the next day.
+From Barua we took a car back to Shimla, about 200 km and most of the day. In places the road is cut straight into the mountain, with rock hanging over the cars.
+
+[photo rockroad] Rock overhanging the road on the drive back. We spent the night in an Airbnb near the Shimla ISBT, rested, and I took the bus home to Delhi the next day.
 
 ## Should you do Buran Ghati?
 
