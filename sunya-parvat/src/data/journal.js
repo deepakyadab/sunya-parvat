@@ -105,7 +105,9 @@ The last walk is downhill through forest to Barua village, about 5 to 7 km, whic
 
 From Barua we took a car back to Shimla, about 200 km and most of the day. In places the road is cut straight into the mountain, with rock hanging over the cars.
 
-[photo rockroad] Rock overhanging the road on the drive back. We spent the night in an Airbnb near the Shimla ISBT, rested, and I took the bus home to Delhi the next day.
+[photo rockroad] Rock overhanging the road on the drive back.
+
+I stayed overnight in Shimla, rested, and took the bus home to Delhi the next day.
 
 ## Should you do Buran Ghati?
 
