@@ -1,5 +1,70 @@
 [
   {
+    "src": "/journal/buran-ghati-four-of-us/meadow-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-four-of-us/meadow-640.jpg",
+    "width": 1280,
+    "height": 960,
+    "scope": "route",
+    "alt": {
+      "en": "A golden meadow below the pass, with two trekkers small in the distance"
+    },
+    "author": "Sunya Parvat",
+    "license": "All rights reserved",
+    "sourceUrl": "/journal/buran-ghati-four-of-us#meadow"
+  },
+  {
+    "src": "/journal/buran-ghati-four-of-us/walkers-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-four-of-us/walkers-640.jpg",
+    "width": 1280,
+    "height": 1706,
+    "scope": "route",
+    "alt": {
+      "en": "A local guide in a Himachali cap walking up the valley towards snowy peaks"
+    },
+    "author": "Sunya Parvat",
+    "license": "All rights reserved",
+    "sourceUrl": "/journal/buran-ghati-four-of-us#walkers"
+  },
+  {
+    "src": "/journal/buran-ghati-four-of-us/cairns-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-four-of-us/cairns-640.jpg",
+    "width": 1280,
+    "height": 960,
+    "scope": "route",
+    "alt": {
+      "en": "Stone cairns on a slate-covered slope, trekkers resting on a knoll behind"
+    },
+    "author": "Sunya Parvat",
+    "license": "All rights reserved",
+    "sourceUrl": "/journal/buran-ghati-four-of-us#cairns"
+  },
+  {
+    "src": "/journal/buran-ghati-four-of-us/climb-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-four-of-us/climb-640.jpg",
+    "width": 1280,
+    "height": 960,
+    "scope": "route",
+    "alt": {
+      "en": "Trekkers climbing a rocky trail beside a boulder field, a deep valley behind"
+    },
+    "author": "Sunya Parvat",
+    "license": "All rights reserved",
+    "sourceUrl": "/journal/buran-ghati-four-of-us#climb"
+  },
+  {
+    "src": "/journal/buran-ghati-four-of-us/stream-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-four-of-us/stream-640.jpg",
+    "width": 1280,
+    "height": 1706,
+    "scope": "route",
+    "alt": {
+      "en": "A clear stream with a log bridge and old dry-stone walls in a green valley"
+    },
+    "author": "Sunya Parvat",
+    "license": "All rights reserved",
+    "sourceUrl": "/journal/buran-ghati-four-of-us#stream"
+  },
+  {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/960px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",
     "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/500px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",
     "srcLarge": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/1280px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",

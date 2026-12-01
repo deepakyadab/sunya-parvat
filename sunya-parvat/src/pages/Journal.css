@@ -17,6 +17,15 @@
 .article__body h2 { font-size: 1.6rem; margin: 2.2rem 0 0.8rem; color: var(--text-primary); }
 .article__body ul { margin: 0 0 1.4rem 1.2rem; }
 .article__body li { margin-bottom: 0.4rem; }
+.article__figure { margin: 2.2rem 0; }
+.article__figure img, .article__figure video { display: block; width: 100%; height: auto; background: var(--bg-3); }
+.article__figure--tall img, .article__figure--tall video { max-height: 85vh; width: auto; max-width: 100%; margin: 0 auto; }
+.article__figure figcaption { font-size: 0.82rem; line-height: 1.55; color: var(--text-muted); margin-top: 0.6rem; }
+/* on phones, photos run edge to edge (matches .container--narrow padding) */
+@media (max-width: 600px) {
+  .article__figure { margin-left: -1rem; margin-right: -1rem; }
+  .article__figure figcaption { padding: 0 1rem; }
+}
 .article__sig { font-family: var(--font-serif); font-style: italic; color: var(--text-muted); margin-top: 2rem; }
 .article__treks { padding-top: 4rem; }
 .article__treks .section-title { margin-bottom: 1.5rem; }

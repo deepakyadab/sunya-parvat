@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useLang } from '../i18n';
 import './TrekGallery.css';
 
@@ -104,6 +105,9 @@ export default function TrekGallery({ trek, photos }) {
   const [open, setOpen] = useState(null);
   const triggers = useRef([]);
   if (!photos.length) return null;
+  // our own trek photos (served from this site) are credited apart from Wikimedia ones
+  const own = photos.filter(p => String(p.sourceUrl).startsWith('/'));
+  const common = photos.filter(p => !String(p.sourceUrl).startsWith('/'));
   const name = tx(trek.name);
   // 3-column grid, first photo 2×2: widen the last tile so the final row is never ragged.
   const spare = photos.length >= 3 ? (photos.length + 3) % 3 : 0;
@@ -132,8 +136,14 @@ export default function TrekGallery({ trek, photos }) {
         ))}
       </ul>
       <p className="gallery__credits">
-        {t('gallery.credits')}{' '}
-        {photos.map((p, i) => <React.Fragment key={p.sourceUrl}>{i > 0 && '; '}<Credit p={p} /></React.Fragment>)}
+        {own.length > 0 && (
+          <span className="gallery-credit">
+            {t('gallery.own', { n: own.length })}{' '}
+            <Link to={own[0].sourceUrl.split('#')[0]}>{t('gallery.ownStory')}</Link>{common.length > 0 && ' '}
+          </span>
+        )}
+        {common.length > 0 && <>{t('gallery.credits')}{' '}
+          {common.map((p, i) => <React.Fragment key={p.sourceUrl}>{i > 0 && '; '}<Credit p={p} /></React.Fragment>)}</>}
       </p>
       {open != null && <Lightbox photos={photos} index={open} onIndex={setOpen} onClose={close} title={name} />}
     </div>

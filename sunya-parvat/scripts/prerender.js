@@ -85,7 +85,12 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
     add(`/journal/${a.id}`, {
       title: a.title[l],
       description: a.summary[l],
-      body: `<article lang="${l}"><h1>${esc(a.title[l])}</h1>${String(a.body[l]).split(/\n\s*\n/).map(p => `<p>${esc(p.replace(/^## /, ''))}</p>`).join('')}</article>`,
+      image: a.media && a.media.cover ? `${SITE}/journal/${a.media.folder}/${a.media.cover}-1280.jpg` : undefined,
+      body: `<article lang="${l}"><h1>${esc(a.title[l])}</h1>${String(a.body[l]).split(/\n\s*\n/).map(p => {
+        const m = p.trim().match(/^\[(photo|video) ([a-z0-9-]+)\]\s*(.*)$/);
+        if (m) return a.media && m[1] === 'photo' ? `<figure><img src="/journal/${a.media.folder}/${m[2]}-640.jpg" alt="${esc(m[3])}" /><figcaption>${esc(m[3])}</figcaption></figure>` : '';
+        return /^## /.test(p) ? `<h2>${esc(p.slice(3))}</h2>` : `<p>${esc(p)}</p>`;
+      }).join('')}</article>`,
     });
   });
   add('/ask', { title: 'Ask Sunya', description: 'Ask questions about treks on this site in English or Hindi.', body: '<h1>Ask Sunya</h1>' });

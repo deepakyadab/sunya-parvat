@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import { useReducedMotion } from 'framer-motion';
 import { getArticle } from '../data/journal';
 import { getTrek } from '../data/treks';
 import { useLang } from '../i18n';
@@ -9,8 +10,36 @@ import * as fmt from '../lib/format';
 import NotFound from './NotFound';
 import './Journal.css';
 
-/* Minimal block renderer: "## " headings, "- " bullet lists, paragraphs. */
-function Body({ text }) {
+/* A photo or short video from the article's own folder (public/journal/<id>/). */
+function Media({ folder, item, name, kind, caption }) {
+  const base = `/journal/${folder}/${name}`;
+  const videoRef = useRef(null);
+  const reduce = useReducedMotion();
+  // Short silent clips play by themselves while on screen (React does not set the
+  // `muted` attribute browsers need for autoplay, so start it from here).
+  useEffect(() => {
+    const v = videoRef.current;
+    if (!v || reduce || typeof IntersectionObserver === 'undefined') return undefined;
+    v.muted = true;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: 0.4 });
+    io.observe(v);
+    return () => io.disconnect();
+  }, [reduce]);
+  return (
+    <figure className={`article__figure${item.h > item.w ? ' article__figure--tall' : ''}`}>
+      {kind === 'video'
+        ? <video ref={videoRef} src={`${base}.mp4`} poster={`${base}.jpg`} width={item.w} height={item.h} muted loop playsInline controls preload="metadata" aria-label={caption} />
+        : <img src={`${base}-1280.jpg`} srcSet={`${base}-640.jpg 640w, ${base}-1280.jpg 1280w`} sizes="(max-width: 760px) 100vw, 720px"
+            width={item.w} height={item.h} alt={caption} loading="lazy" decoding="async" />}
+      {caption && <figcaption>{caption}</figcaption>}
+    </figure>
+  );
+}
+
+/* Minimal block renderer: "## " headings, "- " bullet lists, paragraphs,
+   and "[photo name] caption" / "[video name] caption" lines for articles with `media`. */
+const MEDIA_RE = /^\[(photo|video) ([a-z0-9-]+)\]\s*(.*)$/;
+function Body({ text, media }) {
   const blocks = String(text || '').trim().split(/\n\s*\n/);
   const out = [];
   blocks.forEach((b, i) => {
@@ -19,7 +48,13 @@ function Body({ text }) {
     const flushList = key => { if (buf.length) { out.push(<ul key={key}>{buf.map((l, j) => <li key={j}>{l}</li>)}</ul>); buf = []; } };
     lines.forEach((line, j) => {
       const l = line.trim();
-      if (l.startsWith('## ')) { flushList(`${i}-${j}-ul`); out.push(<h2 key={`${i}-${j}`}>{l.slice(3)}</h2>); }
+      const m = l.match(MEDIA_RE);
+      if (m) {
+        flushList(`${i}-${j}-ul`);
+        const item = media && media.items[m[2]];
+        if (item) out.push(<Media key={`${i}-${j}`} folder={media.folder} item={item} name={m[2]} kind={m[1]} caption={m[3]} />);
+      }
+      else if (l.startsWith('## ')) { flushList(`${i}-${j}-ul`); out.push(<h2 key={`${i}-${j}`}>{l.slice(3)}</h2>); }
       else if (l.startsWith('- ')) buf.push(l.slice(2));
       else if (l) { flushList(`${i}-${j}-ul`); out.push(<p key={`${i}-${j}`}>{l}</p>); }
     });
@@ -62,7 +97,7 @@ export default function Article() {
 
       <div className="container--narrow" lang={showLang}>
         <p className="article__lede">{a.summary[showLang]}</p>
-        <Body text={a.body[showLang]} />
+        <Body text={a.body[showLang]} media={a.media} />
         {a.kind === 'reflection' && <p className="article__sig">— Deepak Yadav</p>}
       </div>
 

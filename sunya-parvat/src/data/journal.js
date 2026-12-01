@@ -11,6 +11,111 @@
 
 const reflections = [
   {
+    id: 'buran-ghati-four-of-us', kind: 'reflection', languages: ['en'],
+    title: { en: 'Four of us, and Buran Ghati' },
+    subtitle: { en: 'Seven days from the apple village of Janglik, over a 15,000 ft pass, down to Barua in Kinnaur' },
+    summary: { en: 'There were four of us. On a trail where some groups were twenty or thirty people, we were the smallest group at every campsite, and I think that is a big part of why this trek felt the way it did.' },
+    date: '2026-12-01', readTime: 6, relatedTreks: ['buran-ghati'], topics: ['buran ghati', 'himachal', 'kinnaur', 'trek story', 'pass crossing', 'september'],
+    // Photos and video live in public/journal/buran-ghati-four-of-us/ (location data removed).
+    media: {
+      folder: 'buran-ghati-four-of-us',
+      cover: 'temple',
+      items: {
+        temple: { w: 1280, h: 1706 }, ridge: { w: 1280, h: 960 }, litham: { w: 1280, h: 720 }, goats: { w: 1280, h: 960 },
+        boots: { w: 1280, h: 1706 }, maggi: { w: 1280, h: 1706 }, dusk: { w: 1280, h: 1706 }, glow: { w: 1280, h: 960 },
+        river: { w: 1280, h: 960 }, flowers: { w: 960, h: 540 },
+      },
+    },
+    body: { en: `This isn't a trek guide. Trek companies already have plenty of those. This is how Buran Ghati actually went for us in late September 2026, day by day: the heights, the food, the cold, and a few things you won't find on a brochure. If you only want the practical details, they are in a short list at the end.
+
+## Day 1 · Delhi to Shimla to Janglik (9,200 ft)
+
+I took a bus from Delhi ISBT to Shimla and met the rest of the team there. We went with a trek company. We left Shimla around 9 in the morning. It is a long drive, about 160 km, and we reached Janglik between 4 and 5 in the evening.
+
+Janglik sits at about 9,200 ft (2,800 m) and it is the last village on the road. It is also apple country. We walked around the orchards and asked the families who own them if we could try an apple. They were so kind and sweet about it. Then dinner in the village, and an early night.
+
+## Day 2 · Janglik to Dayara Thach (11,150 ft)
+
+We started at 7:30 in the morning. Early on the trail we passed the wooden temple of the local deity, Jakh Devta. It is built in layers of wood and stone, with a slate roof, and the sun was just coming over the ridge behind it. It was very quiet and very soothing, a good way to begin.
+
+[photo temple] The temple of Jakh Devta, early morning on the way out of Janglik.
+
+This temple is not just a pretty building. Accounts of Janglik say villagers still take important decisions only after the devta gives consent. Pass it slowly.
+
+From there it is a steady climb to Dayara Thach, around 6 to 7 km and about 2,000 ft of height gain in the day.
+
+## Days 3 and 4 · Litham (11,800 ft) and Chandranahan Lake (13,200 ft)
+
+Dayara to Litham is a short day, about 4 to 5 km. Litham is the busy one. In the photo below you can count the tents, and that is only part of the campsite. Groups from the big trek companies camp here, and there were a lot of them. If you are picturing an empty valley, Litham isn't it. It is still beautiful, but go in knowing that.
+
+[photo litham] Litham campsite. This is what a popular Himalayan camp looks like in season.
+
+We spent two nights at Litham. On day 4 we walked up to Chandranahan Lake, at about 13,200 ft (4,020 m), roughly 6 km there and back. Chandranahan is where the Pabbar river begins, and the walk up doubles as acclimatisation for the pass. It was really great.
+
+We also tried rappelling at Litham, and honestly it was one of the most fun parts of the whole trek.
+
+This is where being a small group paid off. Our two local guides, Pradeep and Rohit, were very sweet people and always ready to help. Our trek leader was kind, very knowledgeable, and genuinely interesting to talk to. With only four of us, we actually got to know them, and each other.
+
+## Day 5 · Litham to Dhunda (13,100 ft)
+
+About 4 to 5 km up to Dhunda, the last camp before the pass. On the way up we passed local shepherds moving their herds of long-haired goats across the slopes.
+
+[photo goats] Long-haired goats on the way up to Dhunda.
+
+[photo ridge] The ridge on the way up to Dhunda, with the moon still out.
+
+Dhunda is high, open and cold. We spotted mountain deer on the slopes here, which you don't see often.
+
+[photo boots] Afternoon at Dhunda, from the door of our tent.
+
+A word on food, because people always ask: it was really good. Puri sabzi, sandwiches in the morning, milk, and the tea was fantastic. Sometimes Maggi. We also carried our own dry fruits for the walking hours.
+
+[photo maggi] Maggi on the trail, with the mules taking a break behind.
+
+That night at Dhunda was the coldest of the trek. Weather records put it at around minus 5 at that height, and it felt much colder. In the morning there was ice all over the tents, and our hands were freezing.
+
+[photo dusk] Dhunda at dusk. The cloud sat below the ridge all evening.
+
+## Day 6 · Over Buran Ghati (15,000 ft) to Munirang (11,100 ft)
+
+We were up before 2 am. Breakfast, a packed lunch, headlamps on. Seven of us left together: the four of us, the two local guides and our trek leader. We reached the top at about 5:15 in the morning.
+
+Buran Ghati is about 15,000 ft (4,550 m). From the top you can see the Kinner Kailash range, and somewhere behind you is Rupin Pass and the Rupin valley. Our trek leader told us that when a group crossing Rupin and a group crossing Buran happen to reach their passes at the same time, the leaders sometimes talk to each other on walkie-talkies, across the mountains. What a thing to hear on top of a pass.
+
+[photo glow] The ridges going gold.
+
+Buran Ghati is famous for its descent. Earlier in the season, the far side of the pass is a wall of snow and ice, and you go down it on a rope. When we crossed there was no ice, so no rope on the pass for us. It was still a very steep way down, and it needs care. Reaching Munirang after that, the feeling of having done it was huge.
+
+Munirang camp is beside the river, at about 11,100 ft. That last night was the best one. We played cards for hours: bluff, and a new game our trek leader taught us.
+
+[photo river] By the river in the evening light.
+
+## Day 7 · Munirang to Barua (7,700 ft), and back to Shimla
+
+The last walk is downhill through forest to Barua village, about 5 to 7 km, which took us between 3 and 5 hours. It rained, and the slopes were covered in white and pink flowers. On the way into Barua we tried siddu, the local steamed bread.
+
+[video flowers] The last morning, walking down to Barua in the rain.
+
+From Barua we took a car back to Shimla, about 200 km and most of the day. We spent the night in an Airbnb near the Shimla ISBT, rested, and I took the bus home to Delhi the next day.
+
+## Should you do Buran Ghati?
+
+You need to be reasonably fit. But more than your legs, it tests your head: the 2 am start, the cold at Dhunda, the steep way down from the pass. If you can handle that, it is a very scenic trek, and it changes every single day, from apple orchards to meadows to bare rock and back down into forest.
+
+And if you can, go in a small group.
+
+## The short version
+
+- Route: Janglik, Dayara Thach, Litham, Chandranahan Lake, Dhunda, Buran Ghati, Munirang, Barua
+- Days: 8 from Delhi to Delhi, with 6 days of walking and a lake day at Litham
+- Highest point: Buran Ghati pass, about 15,000 ft (4,550 m)
+- When we went: late September 2026. No snow or ice on the pass by then.
+- Coldest night: Dhunda, around minus 5 by the weather records
+- Group: 4 trekkers, 2 local guides and a trek leader, with a trek company
+- Carry: a good headlamp for the 2 am start, warm layers and gloves for Dhunda, your own dry fruits
+- Getting there: bus from Delhi to Shimla, then about 160 km by road to Janglik. Back: Barua to Shimla, about 200 km.` },
+  },
+  {
     id: 'what-altitude-does', kind: 'reflection', languages: ['en'],
     title: { en: 'What altitude actually does to you' },
     subtitle: { en: 'It is not what the guide books say' },
