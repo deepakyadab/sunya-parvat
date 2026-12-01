@@ -11,14 +11,14 @@
 
 const reflections = [
   {
-    id: 'buran-ghati-four-of-us', kind: 'reflection', languages: ['en'],
-    title: { en: 'Four of us, and Buran Ghati' },
-    subtitle: { en: 'Seven days from the apple village of Janglik, over a 15,000 ft pass, down to Barua in Kinnaur' },
-    summary: { en: 'There were four of us. On a trail where some groups were twenty or thirty people, we were the smallest group at every campsite, and I think that is a big part of why this trek felt the way it did.' },
+    id: 'buran-ghati-solo', kind: 'reflection', languages: ['en'],
+    title: { en: 'Solo to Buran Ghati: seven days from Janglik to Kinnaur' },
+    subtitle: { en: 'From the apple orchards of Janglik, over a 15,000 ft pass, down to Barua in the rain' },
+    summary: { en: 'I went solo, and joined a batch that had only four trekkers. On a trail where some groups were twenty or thirty people, we were the smallest group at every campsite, and I think that is a big part of why this trek felt the way it did.' },
     date: '2026-12-01', readTime: 6, relatedTreks: ['buran-ghati'], topics: ['buran ghati', 'himachal', 'kinnaur', 'trek story', 'pass crossing', 'september'],
-    // Photos and video live in public/journal/buran-ghati-four-of-us/ (location data removed).
+    // Photos and video live in public/journal/buran-ghati-solo/ (location data removed).
     media: {
-      folder: 'buran-ghati-four-of-us',
+      folder: 'buran-ghati-solo',
       cover: 'temple',
       items: {
         temple: { w: 1280, h: 1706 }, ridge: { w: 1280, h: 960 }, litham: { w: 1280, h: 720 }, goats: { w: 1280, h: 960 },
@@ -30,7 +30,7 @@ const reflections = [
 
 ## Day 1 · Delhi to Shimla to Janglik (9,200 ft)
 
-I took a bus from Delhi ISBT to Shimla and met the rest of the team there. We went with a trek company. We left Shimla around 9 in the morning. It is a long drive, about 160 km, and we reached Janglik between 4 and 5 in the evening.
+I went on my own. I took a bus from Delhi ISBT to Shimla and met the rest of the group there: a trek company batch of just four trekkers, me included, all strangers to each other. We left Shimla around 9 in the morning. It is a long drive, about 160 km, and we reached Janglik between 4 and 5 in the evening.
 
 Janglik sits at about 9,200 ft (2,800 m) and it is the last village on the road. It is also apple country. We walked around the orchards and asked the families who own them if we could try an apple. They were so kind and sweet about it. Then dinner in the village, and an early night.
 

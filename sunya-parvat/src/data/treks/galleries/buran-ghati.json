@@ -1,7 +1,7 @@
 [
   {
-    "src": "/journal/buran-ghati-four-of-us/meadow-1280.jpg",
-    "srcSmall": "/journal/buran-ghati-four-of-us/meadow-640.jpg",
+    "src": "/journal/buran-ghati-solo/meadow-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-solo/meadow-640.jpg",
     "width": 1280,
     "height": 960,
     "scope": "route",
@@ -10,11 +10,11 @@
     },
     "author": "Sunya Parvat",
     "license": "All rights reserved",
-    "sourceUrl": "/journal/buran-ghati-four-of-us#meadow"
+    "sourceUrl": "/journal/buran-ghati-solo#meadow"
   },
   {
-    "src": "/journal/buran-ghati-four-of-us/walkers-1280.jpg",
-    "srcSmall": "/journal/buran-ghati-four-of-us/walkers-640.jpg",
+    "src": "/journal/buran-ghati-solo/walkers-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-solo/walkers-640.jpg",
     "width": 1280,
     "height": 1706,
     "scope": "route",
@@ -23,11 +23,11 @@
     },
     "author": "Sunya Parvat",
     "license": "All rights reserved",
-    "sourceUrl": "/journal/buran-ghati-four-of-us#walkers"
+    "sourceUrl": "/journal/buran-ghati-solo#walkers"
   },
   {
-    "src": "/journal/buran-ghati-four-of-us/cairns-1280.jpg",
-    "srcSmall": "/journal/buran-ghati-four-of-us/cairns-640.jpg",
+    "src": "/journal/buran-ghati-solo/cairns-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-solo/cairns-640.jpg",
     "width": 1280,
     "height": 960,
     "scope": "route",
@@ -36,11 +36,11 @@
     },
     "author": "Sunya Parvat",
     "license": "All rights reserved",
-    "sourceUrl": "/journal/buran-ghati-four-of-us#cairns"
+    "sourceUrl": "/journal/buran-ghati-solo#cairns"
   },
   {
-    "src": "/journal/buran-ghati-four-of-us/climb-1280.jpg",
-    "srcSmall": "/journal/buran-ghati-four-of-us/climb-640.jpg",
+    "src": "/journal/buran-ghati-solo/climb-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-solo/climb-640.jpg",
     "width": 1280,
     "height": 960,
     "scope": "route",
@@ -49,11 +49,11 @@
     },
     "author": "Sunya Parvat",
     "license": "All rights reserved",
-    "sourceUrl": "/journal/buran-ghati-four-of-us#climb"
+    "sourceUrl": "/journal/buran-ghati-solo#climb"
   },
   {
-    "src": "/journal/buran-ghati-four-of-us/stream-1280.jpg",
-    "srcSmall": "/journal/buran-ghati-four-of-us/stream-640.jpg",
+    "src": "/journal/buran-ghati-solo/stream-1280.jpg",
+    "srcSmall": "/journal/buran-ghati-solo/stream-640.jpg",
     "width": 1280,
     "height": 1706,
     "scope": "route",
@@ -62,7 +62,7 @@
     },
     "author": "Sunya Parvat",
     "license": "All rights reserved",
-    "sourceUrl": "/journal/buran-ghati-four-of-us#stream"
+    "sourceUrl": "/journal/buran-ghati-solo#stream"
   },
   {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg/960px-Chandranahan_Sangla_Pass_Kinnaur-Shimla-4.jpg",
